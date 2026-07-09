@@ -1,6 +1,6 @@
 # Este projeto simula um sistema bancário simples, 100% operado via terminal, desenvolvido com base nos conteúdos apresentados nas aulas da DIO (Digital Innovation One) e **incrementado com melhorias visuais e estruturais**.
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
 - Depósito com validação de valor  
 - Saque com limite de valor e quantidade diária  
@@ -10,7 +10,7 @@
 
 ---
 
-## 🧠 Tecnologias e conceitos aplicados
+##  Tecnologias e conceitos aplicados
 
 - **Python 3**  
 - **Programação Orientada a Objetos (POO)**  
@@ -22,7 +22,7 @@
 
 ---
 
-## 🎨 Diferenciais do projeto
+##  Diferenciais do projeto
 
 Além de seguir a lógica ensinada nas aulas, foram feitos diversos incrementos para elevar a experiência do usuário, mesmo dentro do terminal:
 
@@ -33,7 +33,7 @@ Além de seguir a lógica ensinada nas aulas, foram feitos diversos incrementos 
 
 ---
 
-## 📸 Exemplo no terminal
+##  Exemplo no terminal
 
 ```plaintext
 ████████╗██╗  ██╗ █████╗ ██╗     ██╗██╗   ██╗███╗   ███╗
