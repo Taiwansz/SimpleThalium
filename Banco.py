@@ -39,22 +39,22 @@ class ContaBancaria:
     def exibir_extrato(self):
         print(Fore.CYAN + "\n╔════════════════════════ EXTRATO ════════════════════════╗")
         if not self.extrato:
-            print("║ Nenhuma movimentação registrada.                      ║")
+            print("║ Nenhuma movimentação registrada.                        ║")
         else:
             for operacao in self.extrato:
-                print(f"║ {operacao:<50}║")
-        print(f"║ Saldo atual: R$ {self.saldo:>37.2f} ║")
+                print(f"║ {operacao:<56}║")
+        print(f"║ Saldo atual: R$ {self.saldo:>39.2f} ║")
         print("╚═════════════════════════════════════════════════════════╝")
 
 def mostrar_menu():
     menu = f"""
 {Fore.YELLOW}
 ╔════════════════════ MENU ════════════════════╗
-║ [d] Depositar                               ║
-║ [s] Sacar                                   ║
-║ [e] Extrato                                 ║
-║ [q] Sair                                    ║
-╚═════════════════════════════════════════════╝
+║ [d] Depositar                                ║
+║ [s] Sacar                                    ║
+║ [e] Extrato                                  ║
+║ [q] Sair                                     ║
+╚══════════════════════════════════════════════╝
 => """
     return input(textwrap.dedent(menu))
 
